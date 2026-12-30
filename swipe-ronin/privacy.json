@@ -1,0 +1,68 @@
+{
+  "meta": {
+    "appName": "Swipe Ronin: Samurai Slash",
+    "company": "Turul Games",
+    "contactEmail": "turulgames0@gmail.com",
+    "website": "",
+    "platform": "Google Play",
+    "effectiveDate": "2026-12-31",
+    "lastUpdated": "2026-12-31",
+    "version": "1.0.0",
+    "language": "en"
+  },
+  "intro": "This Privacy Policy explains how Turul Games (\"we\", \"us\", \"our\") collects, uses, and protects information when you play Swipe Ronin: Samurai Slash (the \"Game\"), available on Google Play.",
+  "sections": [
+    {
+      "heading": "1. Information We Collect",
+      "body": "The Game has no account or sign-in, and we do not ask for your name, email address, phone number, contacts, photos, or precise location. We receive your email address only if you write to us.\n\nThe Game and the third-party services it uses automatically collect:\n- Gameplay data: which levels you start, complete, fail, or leave, the number of attempts, how long a level takes, where and how your character was defeated, swipe results, and how long the Game stays open.\n- Device and technical information: device model, operating system version, app version, language, and approximate region (such as country or city) derived from your IP address.\n- Identifiers: the Firebase app instance ID, the Crashlytics installation ID, and the Android Advertising ID where it is available on your device.\n- Diagnostic data: crash logs, error reports, and the level or encounter you were playing when a crash happened.\n\nThis information is pseudonymous. We use it to operate and improve the Game, not to identify you personally."
+    },
+    {
+      "heading": "2. How We Use Information",
+      "body": "We use the information described above to:\n- Understand where players get stuck, so we can balance and improve levels;\n- Detect, diagnose, and fix crashes, bugs, and performance issues;\n- Measure how the Game is used overall;\n- Reply to you when you contact us."
+    },
+    {
+      "heading": "3. Game Progress Saved on Your Device",
+      "body": "Your progress (such as your current level, highest completed level, and attempt count) is saved in a file on your device. We do not store your save file on our servers. If backup is turned on in your Android settings, Android may include app data in the backup linked to your own Google account; that backup is controlled by you and Google, not by us."
+    },
+    {
+      "heading": "4. Analytics and Crash Reporting",
+      "body": "We use Google Analytics for Firebase and Firebase Crashlytics, both provided by Google, to understand how the Game is used and how stable it is. They process the gameplay, device, identifier, and diagnostic data described in section 1 on our behalf.\n- Google / Firebase privacy information: https://firebase.google.com/support/privacy\n- How Google uses data from apps that use its services: https://policies.google.com/technologies/partner-sites"
+    },
+    {
+      "heading": "5. Advertising and Purchases",
+      "body": "The Game does not show advertisements and does not offer in-app purchases. The Advertising ID is used for analytics only, not to show you ads. If this changes, we will update this policy before or when the change is released."
+    },
+    {
+      "heading": "6. Third-Party Services",
+      "body": "The Game relies on the following third parties, each governed by its own privacy policy:\n- Google Firebase (analytics and crash reporting) - https://firebase.google.com/support/privacy\n- Google Play and Google Play Services (distribution and device services) - https://policies.google.com/privacy\n- Unity Technologies (game engine, which may process basic technical information about your device) - https://unity.com/legal/privacy-policy"
+    },
+    {
+      "heading": "7. Sharing of Information",
+      "body": "We do not sell your personal information. Information is processed by the service providers listed above so they can perform their functions, and may be disclosed where required by law or to protect our legal rights."
+    },
+    {
+      "heading": "8. Children's Privacy",
+      "body": "The Game contains stylized violence and blood and is not directed to children under the age of 13 (or the minimum age required in your country). We do not knowingly collect personal information from children. If you believe a child has provided us with personal information, please contact us at turulgames0@gmail.com and we will delete it."
+    },
+    {
+      "heading": "9. Data Retention and Security",
+      "body": "Your game progress stays on your device until you clear the Game's data or uninstall it. Analytics and crash data are kept by Google for a limited period under the retention settings of those services. Emails you send us are kept only as long as needed to handle your request. Data sent to these services is encrypted in transit. We take reasonable measures to protect information, but no method of transmission or storage is 100% secure."
+    },
+    {
+      "heading": "10. Your Rights and Choices",
+      "body": "Depending on where you live, you may have rights under laws such as the GDPR (EU/EEA/UK), the CCPA/CPRA (California), or KVKK (Turkey), including the right to access, correct, delete, or restrict the processing of your personal data, and the right to object to processing.\n\nYou can:\n- Delete your saved progress by clearing the Game's data in Android settings or uninstalling the Game;\n- Reset or delete your Advertising ID in your device settings, usually under Settings > Google > Ads or Settings > Privacy > Ads;\n- Email us at turulgames0@gmail.com to ask about or request deletion of your data.\n\nBecause the Game has no accounts, we may not be able to tell which analytics records belong to you. If so, we will explain this and may ask for more information that helps us find them."
+    },
+    {
+      "heading": "11. International Data Transfers",
+      "body": "Our service providers may process and store data on servers located outside your country of residence, including in the United States. Where required, these providers rely on appropriate safeguards such as Standard Contractual Clauses."
+    },
+    {
+      "heading": "12. Changes to This Policy",
+      "body": "We may update this Privacy Policy from time to time. When we do, we will update the \"Last updated\" date and, for significant changes, provide a notice inside the Game where appropriate. The current version is always available at this page."
+    },
+    {
+      "heading": "13. Contact Us",
+      "body": "If you have any questions about this Privacy Policy, contact us at:\nTurul Games\nturulgames0@gmail.com"
+    }
+  ]
+}
